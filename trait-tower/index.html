@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trait Tower — kevinjeromedavy.dev</title>
+  <link rel="stylesheet" href="../../assets/arcade.css" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main class="cabinet">
+    <header class="topbar">
+      <div class="brand">
+        <h1>Trait Tower</h1>
+        <p>Strategy • Reimagined Quarto</p>
+      </div>
+      <div class="hud">
+        <div class="pill">Score <span id="score">0</span></div>
+        <div class="pill">Best <span id="best">0</span></div>
+        <button id="soundBtn" class="icon-btn active" type="button">SFX: ON</button>
+        <button id="crtBtn" class="icon-btn" type="button">CRT</button>
+      </div>
+    </header>
+    <section id="stageWrap" class="stage-wrap">
+      <canvas id="stage" width="760" height="440"></canvas>
+    </section>
+    <footer class="footer">
+      <p class="controls-note">Align four discs vertically, horizontally, or diagonally. <strong>Controls:</strong> Click column to drop</p>
+      <div class="actions">
+        <button id="restartBtn" class="btn btn-primary" type="button">Restart</button>
+        <a class="btn btn-ghost" href="../../index.html">← Arcade Hub</a>
+      </div>
+    </footer>
+  </main>
+  <script src="../../assets/engines.js" defer></script>
+  <script src="./game.js" defer></script>
+</body>
+</html>
